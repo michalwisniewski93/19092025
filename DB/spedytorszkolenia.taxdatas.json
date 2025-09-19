@@ -1,0 +1,15 @@
+[{
+  "_id": {
+    "$oid": "6867cecac69b1bd9988c38d8"
+  },
+  "sellercompanyname": "LOGI DIGITAL Krzysztof Wiśniewski",
+  "sellercompanystreet": "Derdowskiego 9/17",
+  "sellercompanypostcode": "85795",
+  "sellercompanycity": "Bydgoszcz",
+  "sellercompanynip": "5541012980",
+  "sellercompanyregon": "8934909390",
+  "invoicesactualnumber": 3,
+  "vatpercentage": 0,
+  "basisforvatexemption": "Zwolnienie podmiotowe na podstawie art. 113 ust. 1 ustawy o VAT",
+  "lastReset": "Sat Sep 13 2025 10:58:03 GMT+0000 (Coordinated Universal Time)"
+}]
